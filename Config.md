@@ -16,6 +16,6 @@ Key | Values | Description
 
 1 degree of longitude is 110 km at the equator and goes to 0 km as you go to the north/south pole. There's no automatic mechanism for calculating that, so you need to adjust the spread of points for the workers, so that they 1) don't overlap too much, and 2) whole scan area is covered.
 
-There's a button for visualizing scan area on the live map.
+There's a button for visualizing scan area on the live map, you can use it to see whether whole scan area is covered.
 
 See [issue #72](https://github.com/modrzew/pokeminer/issues/72) for discussion.
