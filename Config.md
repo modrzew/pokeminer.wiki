@@ -11,6 +11,7 @@ Key | Values | Description
 `ACCOUNTS` | list of `('user', 'password', 'service')` | Service may be `ptc` or `google`. Each worker needs a separate entry here (even if credentials are the same).
 `TRASH_IDS` | `[13, 16, 19, 21, 41, 96]` | Hide these Pokemon from live map.
 `STAGE2` | `[3, 6, 9, 12, 15, 18]` | List of Pokemons used for "stage 2 & rare" section of the report.
+`REPORT_SINCE` | `datetime(2016, 7, 29)` | Date from which reports should start. Set to `None` if you want to disable it.
 
 # Lat & lon gain
 
