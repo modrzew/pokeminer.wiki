@@ -3,6 +3,7 @@ Key | Values | Description
 `DB_ENGINE` | `sqlite:///db.sqlite`<br>`mysql+mysqldb://user:pass@host/database` | Database engine. [Anything acceptable by SQLAlchemy](http://docs.sqlalchemy.org/en/latest/core/engines.html) is accepted here.
 `ENCRYPT_PATH` | `./libencrypt.so`<br>`encrypt.dll` | Encryption library.
 `AREA_NAME` | `u'Wrocław'` | Name of scanned area (e.g. city name) - required for reports.
+`LANGUAGE` | `EN` | Language used to display Pokemon names. Currently supported: `EN`, `DE`, `FR`, `ZH`.
 `MAP_START` | `(12.3456, 14.5)` | Coordinates (lat, lon) of top left corner of the area.
 `MAP_END` | `(13.4567, 15.321)` | Coordinates (lat, lon) of bottom right corner of the area.
 `GRID` | `(4, 5)` | Workers configuration. Also indicates how many workers will be spawned.
