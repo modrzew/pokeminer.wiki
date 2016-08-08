@@ -1,6 +1,6 @@
 Key | Values | Description
 --- | --- | ---
-`DB_ENGINE` | `sqlite:///db.sqlite`<br>`mysql+mysqldb://user:pass@host/database` | Database engine. [Anything acceptable by SQLAlchemy](http://docs.sqlalchemy.org/en/latest/core/engines.html) is accepted here.
+`DB_ENGINE` | `sqlite:///db.sqlite`<br>`mysql+mysqldb://user:pass@host/database` | Database engine. [Anything acceptable by SQLAlchemy](http://docs.sqlalchemy.org/en/latest/core/engines.html) is accepted here, though MySQL and SQLite have been battle-tested.
 `ENCRYPT_PATH` | `./libencrypt.so`<br>`encrypt.dll` | Encryption library.
 `AREA_NAME` | `u'Wrocław'` | Name of scanned area (e.g. city name) - required for reports.
 `LANGUAGE` | `EN` | Language used to display Pokemon names. Currently supported: `EN`, `DE`, `FR`, `ZH`.
