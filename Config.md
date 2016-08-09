@@ -15,3 +15,4 @@ Key | Values | Description
 `STAGE2` | `[3, 6, 9, 12, 15, 18]` | List of Pokemons used for "stage 2 & rare" section of the report.
 `REPORT_SINCE` | `datetime(2016, 7, 29)` | Date from which reports should start. Set to `None` if you want to disable it.
 `GOOGLE_MAPS_KEY` | `abcdef123456` | Temporary moved it from `credentials.json` (meaning you can delete it now), after reports are rewritten to Leaflet it will be removed, too.
+`PROXIES` | `{'http': 'socks5://127.0.0.1:1080', 'https': 'socks5://127.0.0.1:1080'}` | A dict of HTTP proxies, in the same format [requests](http://docs.python-requests.org/en/master/user/advanced/#proxies) accept.
