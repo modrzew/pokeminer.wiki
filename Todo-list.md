@@ -12,3 +12,4 @@ The most official todo list. Because I'm too lazy to set up a bug tracker system
 - [ ] obtain scan radius/delay from API via settings call
 - [ ] load trash/gyms on demand on live map
 - [ ] properly hide Pokemon on live map after disabling and enabling layer
+- [ ] rewrite reports to Leaflet
