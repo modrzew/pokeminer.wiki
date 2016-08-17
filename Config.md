@@ -7,6 +7,7 @@ Key | Values | Description
 `MAP_START` | `(12.3456, 14.5)` | Coordinates (lat, lon) of top left corner of the area.
 `MAP_END` | `(13.4567, 15.321)` | Coordinates (lat, lon) of bottom right corner of the area.
 `GRID` | `(4, 5)` | Workers configuration. Also indicates how many workers will be spawned.
+`DISABLE_WORKERS` | `[1, 3, 5]` | Workers that won't be activated. Use to disable workers that would otherwise scan empty areas.
 `CYCLES_PER_WORKER` | `3` | How many times worker will scan its area before restarting (i.e. logging in again).
 `SCAN_DELAY` | `10` | Minimum number of seconds to wait between each scan request. Note that maximum will be this value + 2 seconds, so that there's different delay between requests.
 `SCAN_RADIUS` | `70` | Determines spread of points, in metres.
